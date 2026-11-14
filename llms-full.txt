@@ -31,7 +31,7 @@ llms.txt, Schema.org, FAQ, technical SEO, интеграции для AI-бот�
 EN: llms.txt, Schema.org, FAQ, technical SEO, integrations for AI bots and neural search.
 
 ## Pricing guide (not a public offer)
-- Аудит AI-ready: от 15 000 ₽
+- Аудит AI-ready: от 10 000 ₽
 - Подготовка под ключ: от 40 000 ₽
 
 ## FAQ

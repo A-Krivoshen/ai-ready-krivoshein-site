@@ -21,7 +21,7 @@ llms.txt, Schema.org, FAQ, technical SEO для AI-ботов и нейропо�
 | | |
 |--|--|
 | **Сайт** | https://ai-ready.krivoshein.site |
-| **Цена (ориентир)** | от 15 000 ₽ |
+| **Цена (ориентир)** | от 10 000 ₽ |
 | **Языки** | RU (default) · EN (toggle) |
 | **Темы** | light / dark |
 | **AI discovery** | `llms.txt`, `agents.md`, JSON-LD, OpenAPI, agent.json |
