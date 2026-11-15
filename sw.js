@@ -1,5 +1,5 @@
 /* PWA service worker — https://ai-ready.krivoshein.site */
-var CACHE = 'krv-ai-ready-eco-20261115';
+var CACHE = 'krv-ai-ready-eco2-20261115';
 var PRECACHE = [
   '/',
   '/privacy.html',
